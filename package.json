@@ -1,0 +1,40 @@
+{
+  "name": "password-strength-checker",
+  "version": "1.0.0",
+  "description": "An interactive web application for checking password strength and generating secure passwords",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "password",
+    "security",
+    "strength-checker",
+    "password-generator",
+    "web-app",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "Password Strength Checker",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/password-strength-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/password-strength-checker/issues"
+  },
+  "homepage": "https://github.com/yourusername/password-strength-checker#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
